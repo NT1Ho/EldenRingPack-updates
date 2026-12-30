@@ -22,6 +22,8 @@
 |---|---|---|
 | [Seamless Co-op](https://www.nexusmods.com/eldenring/mods/510) | 全程联机 | 自动 |
 | [Unlock the framerate](https://www.nexusmods.com/eldenring/mods/216) | 解除 60 帧上限 | 自动 |
+| [RadialMenu](https://github.com/LorenzoFerri/RadialMenu) | 魔法和道具轮盘 | 自动 |
+| [Remove vignette](https://www.nexusmods.com/eldenring/mods/177) | 去掉画面暗角 | 自动 |
 | [Elden Ring DLSS](https://github.com/masonpetrosky/EldenRingDLSS) | 可选，仅 RTX 显卡，勾选后启用，默认质量档 | 自动 |
 | [QuestPath](https://www.nexusmods.com/eldenring/mods/10363) | 记录已遇到的 NPC 任务，默认不剧透 | 可选，见下 |
 | [Transmogrify Armor](https://www.nexusmods.com/eldenring/mods/3596) | 盔甲幻化 | 自动 |
