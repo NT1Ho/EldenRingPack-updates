@@ -8,9 +8,7 @@
 
 1. 用 Steam 装好艾尔登法环。
 2. 把下载的 EXE 放进 `ELDEN RING\Game` 文件夹（和 `eldenring.exe` 在一起），双击运行。
-3. 提示要手动下载的 MOD，点“打开下载页”，登录 Nexus 后下载。不用解压，下载完点“重新检查”。
-4. 点“联机密码”，和朋友填同一个。
-5. 打开 Steam，点“启动联机版”。
+3. 打开 Steam，点“启动联机版”。第一次会让你填联机密码，和朋友填同一个。
 
 联机道具在赐福点休息后获得，名字是英文：房主用 Tiny Great Pot 开房，其他人用 Effigy of Malenia 加入，离开时每个人都用 Separating Mist。
 
@@ -18,15 +16,17 @@
 
 ## 包含的 MOD
 
-这里不存放任何 MOD 文件。更新器从作者的官方地址下载，并核对 SHA-256。
+更新器从作者的官方地址下载 MOD，并核对 SHA-256。只有 Transmogrify Armor 存放在本仓库，它的 MIT 许可证允许分发，安装包原样保留并附带许可证。
 
 | MOD | 作用 | 获取方式 |
 |---|---|---|
 | [Seamless Co-op](https://www.nexusmods.com/eldenring/mods/510) | 全程联机 | 自动 |
 | [Unlock the framerate](https://www.nexusmods.com/eldenring/mods/216) | 解除 60 帧上限 | 自动 |
 | [Elden Ring DLSS](https://github.com/masonpetrosky/EldenRingDLSS) | 可选，仅 RTX 显卡，勾选后启用，默认质量档 | 自动 |
-| [QuestPath](https://www.nexusmods.com/eldenring/mods/10363) | 记录已遇到的 NPC 任务，默认不剧透 | 从 Nexus 手动下载 |
-| [Transmogrify Armor](https://www.nexusmods.com/eldenring/mods/3596) | 盔甲幻化 | 从 Nexus 手动下载 |
-| [Better Camera](https://www.nexusmods.com/eldenring/mods/10664) | 大型敌人自动拉远镜头 | 从 Nexus 手动下载 |
+| [QuestPath](https://www.nexusmods.com/eldenring/mods/10363) | 记录已遇到的 NPC 任务，默认不剧透 | 可选，见下 |
+| [Transmogrify Armor](https://www.nexusmods.com/eldenring/mods/3596) | 盔甲幻化 | 自动 |
+| [Better Camera](https://www.nexusmods.com/eldenring/mods/10664) | 大型敌人自动拉远镜头 | 可选，见下 |
+
+标“可选”的两个 MOD，作者只允许在 Nexus 下载。想用的话自己从 Nexus 下载，不用解压，更新器会自动识别。不装不影响联机。
 
 由 [me3](https://github.com/garyttierney/me3) 加载，DLSS 使用 [ReShade](https://reshade.me)。所有 MOD 的版权归各自作者。
