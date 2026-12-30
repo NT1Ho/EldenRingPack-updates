@@ -24,9 +24,8 @@
 |---|---|---|
 | [Seamless Co-op](https://www.nexusmods.com/eldenring/mods/510) | 全程联机 | 自动 |
 | [Unlock the framerate](https://www.nexusmods.com/eldenring/mods/216) | 解除 60 帧上限 | 自动 |
-| [Map for Goblins](https://www.nexusmods.com/eldenring/mods/10062) | 地图标记，会剧透，F10 设置 | 自动 |
 | [Elden Ring DLSS](https://github.com/masonpetrosky/EldenRingDLSS) | 可选，仅 RTX 显卡，默认关闭 | 自动 |
-| [QuestPath](https://www.nexusmods.com/eldenring/mods/10363) | NPC 任务追踪 | 从 Nexus 手动下载 |
+| [QuestPath](https://www.nexusmods.com/eldenring/mods/10363) | 记录已遇到的 NPC 任务，默认不剧透 | 从 Nexus 手动下载 |
 | [Transmogrify Armor](https://www.nexusmods.com/eldenring/mods/3596) | 盔甲幻化 | 从 Nexus 手动下载 |
 | [Better Camera](https://www.nexusmods.com/eldenring/mods/10664) | 大型敌人自动拉远镜头 | 从 Nexus 手动下载 |
 
